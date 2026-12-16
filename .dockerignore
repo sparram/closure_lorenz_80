@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.git/
+.gitignore
+.venv/
+venv/
+env/
+data/
+checkpoints/
+media/
+*.pth
+*.mat
